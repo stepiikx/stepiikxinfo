@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<title>stepiikx</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+<div class="overlay"></div>
+<div class="noise"></div>
+
+<canvas id="stars"></canvas>
+
+<!-- LANGUAGES -->
+
+<div class="language-box">
+
+    <button class="language-btn" onclick="toggleLanguages()">
+        Languages
+    </button>
+
+    <div class="language-menu" id="languageMenu">
+
+        <button onclick="setLanguage('en')">English</button>
+        <button onclick="setLanguage('cz')">Čeština</button>
+        <button onclick="setLanguage('pl')">Polski</button>
+        <button onclick="setLanguage('de')">Deutsch</button>
+        <button onclick="setLanguage('ru')">Русский</button>
+        <button onclick="setLanguage('es')">Español</button>
+        <button onclick="setLanguage('it')">Italiano</button>
+        <button onclick="setLanguage('fr')">Français</button>
+
+    </div>
+
+</div>
+
+<!-- HERO -->
+
+<header class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="profile-wrap">
+
+            <div class="profile-glow"></div>
+
+            <img
+            src="images/profile.jpg"
+            class="profile">
+
+        </div>
+
+        <h1>stepiikx</h1>
+
+        <p class="subtitle" id="subtitle">
+            stepiikx, a 15-year-old hard dance music producer from the Czech Republic.
+        </p>
+
+        <div class="buttons">
+
+            <button class="btn" onclick="showAbout()" id="moreBtn">
+                More Information
+            </button>
+
+            <button class="btn" onclick="showContact()" id="contactBtn">
+                Contact
+            </button>
+
+        </div>
+
+    </div>
+
+    <a href="#music" class="scroll-arrow">
+        ↓
+    </a>
+
+</header>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <div class="card">
+
+        <h2 id="aboutTitle">
+            More Information
+        </h2>
+
+        <p id="aboutText">
+
+            stepiikx became recognized through his most successful track across streaming platforms such as
+
+            <a href="https://open.spotify.com/artist/3hfmhpSio7wnNF0GOLWLGx?si=QoHU_TAPTFeWJAOk1S-WKA" target="_blank">
+                Spotify
+            </a>,
+
+            <a href="https://music.youtube.com/@stepiikx" target="_blank">
+                YouTube Music
+            </a>
+
+            and
+
+            <a href="https://music.apple.com/us/artist/stepiikx/1847818974" target="_blank">
+                Apple Music
+            </a>.
+
+        </p>
+
+        <a href="#home" class="back">
+            Back
+        </a>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <div class="card">
+
+        <h2>
+            Contact
+        </h2>
+
+        <div class="links">
+
+            <a href="mailto:stepiikx@email.cz">
+                Email: stepiikx@email.cz
+            </a>
+
+            <a href="https://instagram.com/stepiikx" target="_blank">
+                Instagram: stepiikx
+            </a>
+
+            <a href="#">
+                Discord: stepiikx.
+            </a>
+
+            <a href="https://linktr.ee/stepiikx" target="_blank">
+                Linktree
+            </a>
+
+        </div>
+
+        <a href="#home" class="back">
+            Back
+        </a>
+
+    </div>
+
+</section>
+
+<!-- MUSIC -->
+
+<section id="music">
+
+    <div class="card music-card">
+
+        <img
+        src="images/fl-logo.png"
+        class="fl-logo">
+
+        <h2>
+            Music
+        </h2>
+
+        <p>
+            stepiikx produces music inside FL Studio 25.
+        </p>
+
+        <div class="music-images">
+
+            <img src="images/fl-playlist.png">
+
+            <img src="images/fl-mixer.png">
+
+        </div>
+
+        <a
+        href="https://www.image-line.com/"
+        target="_blank"
+        class="fl-btn">
+
+            Download FL Studio
+
+        </a>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
